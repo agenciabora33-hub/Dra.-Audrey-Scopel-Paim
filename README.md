@@ -151,10 +151,10 @@ find . -type f \( -name "*.html" -o -name "*.xml" -o -name "*.txt" \) -exec sed 
 
 ---
 
-## 8. Lista de Pendências para Confirmação com a Profissional
+## 8. Status das Informações da Profissional
 
-Antes do lançamento definitivo, solicite à Dra. Audrey Scopel Paim:
-1. **Número de Registro no CREFITO**: substituir o placeholder `[CREFITO-5/XXXXX-F]` em todas as páginas pelo número oficial.
-2. **Coordenadas Geográficas / Link Google Maps**: confirmar se o link do Google Maps é o do Perfil da Empresa verificado.
-3. **Serviço de Eletrólise**: confirmar se realiza depilação definitiva por eletrólise no consultório para criar a página opcional.
-4. **Tokens de Validação**: preencher `{{GSC_TOKEN}}` e `{{BING_TOKEN}}` no `<head>` da página inicial após cadastrar as propriedades nos buscadores.
+- [x] **Número de Registro no CREFITO**: `CREFITO-5: 251.990-F` devidamente inserido em todas as páginas e rodapés.
+- [x] **Token de Verificação do Google Search Console**: `<meta name="google-site-verification" content="zh45CJj-9q98u4wZT4AMJa3dw9fvwlX4uNVkrJZ2x2Q" />` adicionado ao `<head>` da página inicial.
+- [x] **Mensagens de WhatsApp Padronizadas**: Todos os botões configurados para enviar "Olá! Vi seu contato no Site e gostaria de informações para marcar um horário.".
+- [ ] **Coordenadas Geográficas / Link Google Maps**: confirmar se o link do Google Maps é o do Perfil da Empresa verificado.
+- [ ] **Serviço de Eletrólise**: confirmar se realiza depilação definitiva por eletrólise no consultório para criar a página opcional.

@@ -3,11 +3,11 @@ import { ClinicInfo, ServiceItem, Testimonial, FaqItem } from '../types';
 export const CLINIC_INFO: ClinicInfo = {
   name: "Dra. Audrey Scopel Paim Fisioterapia, Pilates e Taping",
   professionalName: "Dra. Audrey Scopel Paim",
-  crefito: "CREFITO-5 / Especialista Registrada",
+  crefito: "CREFITO-5: 251.990-F",
   phone: "(54) 98423-3245",
   formattedPhone: "54984233245",
   whatsappNumber: "5554984233245",
-  whatsappUrl: "https://wa.me/5554984233245",
+  whatsappUrl: "https://wa.me/5554984233245?text=Ol%C3%A1!%20Vi%20seu%20contato%20no%20Site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20para%20marcar%20um%20hor%C3%A1rio.",
   email: "contato@draaudreyscopelpaim.com.br",
   address: {
     street: "Rua Santos Dumont",
