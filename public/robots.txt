@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dra-audrey-scopel-paim.vercel.app/sitemap.xml

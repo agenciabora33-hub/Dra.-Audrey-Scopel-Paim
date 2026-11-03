@@ -1,0 +1,16 @@
+{
+  "name": "Dra. Audrey Scopel Paim - Fisioterapia e Pilates",
+  "short_name": "Dra. Audrey",
+  "description": "Estúdio de Pilates e Consultório de Fisioterapia em Caxias do Sul - RS.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#124d3a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

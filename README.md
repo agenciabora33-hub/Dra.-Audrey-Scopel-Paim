@@ -36,11 +36,16 @@ Website profissional completo, estático e multipágina desenvolvido em **HTML5 
 ├── politica-de-privacidade/
 │   └── index.html                             # Política de Privacidade (LGPD)
 ├── 404.html                                   # Página 404 customizada com noindex
-├── robots.txt                                 # Diretivas para robôs e referência ao Sitemap
-├── sitemap.xml                                # Mapa de todas as URLs indexáveis
-├── vercel.json                                # Configuração de Clean URLs e cabeçalhos de segurança
-├── favicon.svg                                # Favicon vetorial
-├── site.webmanifest                           # Manifesto web para dispositivos móveis
+├── public/                                    # Pasta estática do Vite (copiada intacta para dist/)
+│   ├── sitemap.xml                            # Mapa XML para o Google Search Console
+│   ├── robots.txt                             # Diretivas de rastreamento com link do sitemap
+│   ├── favicon.svg                            # Favicon vetorial
+│   └── site.webmanifest                       # Manifesto PWA
+├── robots.txt                                 # Cópia na raiz para compatibilidade estática
+├── sitemap.xml                                # Cópia na raiz para compatibilidade estática
+├── vercel.json                                # Configuração de Clean URLs, Content-Types e segurança
+├── favicon.svg                                # Favicon vetorial na raiz
+├── site.webmanifest                           # Manifesto web na raiz
 ├── assets/
 │   ├── css/
 │   │   └── style.css                          # Estilização completa, responsiva e acessível
@@ -48,7 +53,8 @@ Website profissional completo, estático e multipágina desenvolvido em **HTML5 
 │       └── main.js                            # Menu mobile, accordions FAQ e tracking de WhatsApp
 ├── .gitignore                                 # Regras de exclusão do Git
 ├── README.md                                  # Documentação técnica e operacional
-└── package.json                               # Configurações de desenvolvimento local
+├── vite.config.ts                             # Configuração multi-página do Vite
+└── package.json                               # Scripts de build e dependências
 ```
 
 ---
