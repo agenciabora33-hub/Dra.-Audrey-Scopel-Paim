@@ -83,57 +83,46 @@ npm run dev
 
 ---
 
-## 4. Substituição em Massa do Token `{{SITE_URL}}`
+## 4. Domínio de Produção Configurado
 
-O token `{{SITE_URL}}` foi utilizado em tags `canonical`, `og:url`, `og:image`, `robots.txt`, `sitemap.xml` e dados estruturados `JSON-LD`.
+O domínio definitivo da Vercel foi configurado em todas as tags `canonical`, `og:url`, `og:image`, `robots.txt`, `sitemap.xml` e dados estruturados `JSON-LD`:
 
-### Arquivos onde o token `{{SITE_URL}}` aparece:
-1. `robots.txt`
-2. `sitemap.xml`
-3. `index.html`
-4. `sobre/index.html`
-5. `contato/index.html`
-6. `pilates-caxias-do-sul/index.html`
-7. `fisioterapia-saude-da-mulher/index.html`
-8. `fisioterapia-pre-pos-parto/index.html`
-9. `taping-bandagem-elastica/index.html`
-10. `fisioterapia-pre-pos-cirurgia-plastica/index.html`
-11. `massoterapia-liberacao-miofascial/index.html`
-12. `agulhamento-a-seco/index.html`
-13. `abdominal-hipopressivo-diastase/index.html`
-14. `depilacao-a-laser/index.html`
-15. `metodo-high-fitness/index.html`
-16. `politica-de-privacidade/index.html`
+**URL Oficial de Produção:**  
+`https://dra-audrey-scopel-paim.vercel.app/`
 
-### Comando de Substituição em Massa no Terminal (Linux/macOS):
-Substitua `https://draaudreyscopelpaim.com.br` pelo seu domínio real:
+### Caso o site venha a utilizar um domínio próprio personalizado no futuro (ex: `https://draaudreyscopelpaim.com.br`):
+Execute o comando de substituição em lote no terminal:
 
 ```bash
-# Exemplo para Linux / Bash:
-find . -type f \( -name "*.html" -o -name "*.xml" -o -name "*.txt" \) -exec sed -i 's|{{SITE_URL}}|https://draaudreyscopelpaim.com.br|g' {} +
+# Para Linux / Bash:
+find . -type f \( -name "*.html" -o -name "*.xml" -o -name "*.txt" \) -exec sed -i 's|https://dra-audrey-scopel-paim.vercel.app|https://NOVO-DOMINIO.com.br|g' {} +
 
-# Exemplo para macOS (BSD sed):
-find . -type f \( -name "*.html" -o -name "*.xml" -o -name "*.txt" \) -exec sed -i '' 's|{{SITE_URL}}|https://draaudreyscopelpaim.com.br|g' {} +
+# Para macOS (BSD sed):
+find . -type f \( -name "*.html" -o -name "*.xml" -o -name "*.txt" \) -exec sed -i '' 's|https://dra-audrey-scopel-paim.vercel.app|https://NOVO-DOMINIO.com.br|g' {} +
 ```
 
 ---
 
-## 5. Checklist Pós-Deploy no Google Search Console e Bing
+## 5. Checklist de Indexação Imediata no Google Search Console e Bing
 
 1. **Acessibilidade dos Arquivos de Rastreio**:
-   - Abra no navegador `https://SEUDOMINIO.com.br/robots.txt` e confirme resposta HTTP 200.
-   - Abra `https://SEUDOMINIO.com.br/sitemap.xml` e confirme resposta HTTP 200 e URLs corretas.
+   - `https://dra-audrey-scopel-paim.vercel.app/robots.txt` (status 200 OK)
+   - `https://dra-audrey-scopel-paim.vercel.app/sitemap.xml` (status 200 OK)
 2. **Google Search Console**:
-   - Adicione a propriedade com o prefixo de URL exato (ex: `https://SEUDOMINIO.com.br/`).
-   - Insira o token gerado na meta tag `<meta name="google-site-verification" content="...">` em `index.html` ou verifique por registro DNS CNAME/TXT.
-   - Acesse **Sitemaps** no menu lateral e envie `sitemap.xml`.
-   - Utilize a ferramenta **Inspeção de URL** na página inicial e nas principais páginas de serviço, clicando em **Solicitar indexação**.
+   - Adicione a propriedade com o prefixo: `https://dra-audrey-scopel-paim.vercel.app/`
+   - Acesse **Sitemaps** no menu lateral e envie: `sitemap.xml`
+   - Utilize a ferramenta **Inspeção de URL** e solicite a indexação prioritária para:
+     - `https://dra-audrey-scopel-paim.vercel.app/`
+     - `https://dra-audrey-scopel-paim.vercel.app/pilates-caxias-do-sul`
+     - `https://dra-audrey-scopel-paim.vercel.app/fisioterapia-saude-da-mulher`
+     - `https://dra-audrey-scopel-paim.vercel.app/fisioterapia-pre-pos-cirurgia-plastica`
+     - `https://dra-audrey-scopel-paim.vercel.app/taping-bandagem-elastica`
+     - `https://dra-audrey-scopel-paim.vercel.app/sobre`
+     - `https://dra-audrey-scopel-paim.vercel.app/contato`
 3. **Bing Webmaster Tools**:
-   - Conecte o Bing importando diretamente as credenciais do Google Search Console ou via `<meta name="msvalidate.01" content="...">`.
-   - Envie o `sitemap.xml`.
+   - Conecte o Bing importando do Google Search Console ou enviando o sitemap `https://dra-audrey-scopel-paim.vercel.app/sitemap.xml`.
 4. **Perfil da Empresa no Google (Google Meu Negócio)**:
-   - Atualize a URL do site no perfil oficial para o novo endereço.
-   - Garanta que o nome, endereço (R. Santos Dumont, 1264, Sala 502, Bairro Exposição), CEP (95084-390) e telefone ((54) 98423-3245) estejam exatamente iguais aos exibidos no rodapé do site (NAP consistente).
+   - Atualize a URL do site no perfil oficial da empresa para `https://dra-audrey-scopel-paim.vercel.app/`.
 
 ---
 
