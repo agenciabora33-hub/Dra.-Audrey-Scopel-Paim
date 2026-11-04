@@ -8,6 +8,16 @@
   "theme_color": "#124d3a",
   "icons": [
     {
+      "src": "/assets/aistudio/FAVICOM_daff4b0d.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/aistudio/FAVICOM_daff4b0d.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
       "src": "/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
