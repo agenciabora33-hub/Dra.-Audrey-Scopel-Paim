@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="44" viewBox="0 0 168 44" role="img" aria-label="Find us on Google Search">
+  <rect x="0.75" y="0.75" width="166.5" height="42.5" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1.5"/>
+  <g transform="translate(14, 12)">
+    <path d="M19.6 10.23c0-.68-.06-1.36-.18-2.02H10v3.83h5.38a4.6 4.6 0 0 1-2 3.02v2.5h3.23c1.89-1.74 2.99-4.3 2.99-7.33z" fill="#4285F4"/>
+    <path d="M10 20c2.7 0 4.96-.9 6.61-2.43l-3.23-2.5c-.9.6-2.04.96-3.38.96-2.6 0-4.81-1.76-5.6-4.12H1.07v2.58A10 10 0 0 0 10 20z" fill="#34A853"/>
+    <path d="M4.4 11.91A6 6 0 0 1 4.08 10c0-.66.12-1.31.32-1.91V5.51H1.07A10 10 0 0 0 0 10c0 1.61.39 3.14 1.07 4.49l3.33-2.58z" fill="#FBBC05"/>
+    <path d="M10 3.97c1.47 0 2.79.51 3.83 1.5l2.87-2.87C14.95.99 12.7 0 10 0A10 10 0 0 0 1.07 5.51l3.33 2.58C5.19 5.73 7.4 3.97 10 3.97z" fill="#EA4335"/>
+  </g>
+  <text x="42" y="18" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#5f6368" letter-spacing="0.03em">FIND US ON</text>
+  <text x="42" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#202124">Google Search</text>
+</svg>

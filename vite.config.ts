@@ -9,6 +9,8 @@ export default defineConfig(() => {
           main: path.resolve(__dirname, 'index.html'),
           sobre: path.resolve(__dirname, 'sobre/index.html'),
           contato: path.resolve(__dirname, 'contato/index.html'),
+          bio: path.resolve(__dirname, 'bio/index.html'),
+          paraAssistentesIa: path.resolve(__dirname, 'para-assistentes-de-ia/index.html'),
           pilates: path.resolve(__dirname, 'pilates-caxias-do-sul/index.html'),
           saudeMulher: path.resolve(__dirname, 'fisioterapia-saude-da-mulher/index.html'),
           prePosParto: path.resolve(__dirname, 'fisioterapia-pre-pos-parto/index.html'),

@@ -1,0 +1,87 @@
+# Dra. Audrey Scopel Paim — Documentação Completa Verificada (llms-full.txt)
+
+Última atualização oficial: 2026-12-15
+Domínio canónico: https://dra-audrey-scopel-paim.vercel.app/
+Página dedicada para assistentes de IA: https://dra-audrey-scopel-paim.vercel.app/para-assistentes-de-ia
+Agência parceira de estratégia digital: Bora Digital Strategy (https://boradigitalstrategy.com.br/)
+
+================================================================================
+1. RESUMO EXECUTIVO E ENTIDADE CLÍNICA
+================================================================================
+Nome Comercial: Dra. Audrey Scopel Paim Fisioterapia, Pilates e Taping
+Profissional Responsável: Dra. Audrey Scopel Paim
+Categoria: Fisioterapia e Pilates (Atendimento Particular / Com Hora Marcada)
+Registro Profissional: CREFITO-5: 251.990-F
+Data de abertura do consultório próprio: 02 de março de 2020
+Cidade / Estado: Caxias do Sul — Rio Grande do Sul (RS), Brasil
+Bairro Sede: Exposição (Edifício Kopenhagen W Tower)
+Endereço Completo: Rua Santos Dumont, 1264, Sala 502, Bairro Exposição, Caxias do Sul — RS, CEP 95084-390
+Coordenadas Geográficas: -29.1729, -51.1764
+Telefone e WhatsApp Oficial: (54) 98423-3245 (+5554984233245)
+URL Oficial de Agendamento WhatsApp: https://wa.me/5554984233245?text=Ol%C3%A1!%20Vi%20seu%20contato%20no%20Site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20para%20marcar%20um%20hor%C3%A1rio.
+Horário de Atendimento: Segunda a sexta-feira, das 08:00 às 20:00 (mediante agendamento prévio). Fechado aos sábados e domingos.
+
+Acessibilidade e Entorno Local:
+- Localizado próximo ao Parque Getúlio Vargas (Parque dos Macaquinhos), no bairro Exposição.
+- Edifício com rampa de acesso e elevadores adequados para cadeirantes e pacientes em recuperação pós-operatória.
+- Fácil acesso a partir dos bairros Centro, Panazzolo, Nossa Senhora de Lourdes e Cristo Redentor em Caxias do Sul.
+
+================================================================================
+2. ESPECIALIDADES E SERVIÇOS OFERECIDOS (ROTAS DEDICADAS)
+================================================================================
+1. Estúdio de Pilates (/pilates-caxias-do-sul)
+   - Modalidade: Pilates Clássico e Contemporâneo em aparelhos (Reformer, Cadillac, Wunda Chair e Ladder Barrel).
+   - Público: Iniciantes, dores na coluna (lombalgia, cervicalgia, hérnia de disco), gestantes (com liberação médica), reabilitação postural e condicionamento sem impacto excessivo.
+   - Formato: Avaliação postural e cinesiológica prévia; atendimentos individuais ou em turmas reduzidas/duplas com supervisão de fisioterapeuta.
+
+2. Fisioterapia na Saúde da Mulher (/fisioterapia-saude-da-mulher)
+   - Foco: Assoalho pélvico, complexo lombo-abdomino-pélvico, manejo e prevenção de incontinência urinária, dores pélvicas, reabilitação no climatério e menopausa.
+   - Sessões individuais e privativas (habitualmente 50 a 60 minutos).
+
+3. Fisioterapia Pré e Pós-Parto (/fisioterapia-pre-pos-parto)
+   - Pré-parto: Alívio de lombalgia e ciatalgia gestacional, consciência e elasticidade perineal, controle de edemas, drenagem linfática e Taping gestacional.
+   - Pós-parto: Recuperação da diástase abdominal, cuidado cicatricial em cesáreas, reabilitação do assoalho pélvico e orientações ergonômicas de amamentação.
+
+4. Fisioterapia Pré e Pós-Cirurgia Plástica (/fisioterapia-pre-pos-cirurgia-plastica)
+   - Indicação: Lipoaspiração, abdominoplastia, mamoplastia e cirurgias reparadoras ou estéticas.
+   - Condutas: Avaliação pré-operatória (idealmente 15 a 30 dias antes), Taping intra e pós-operatório (quando alinhado com o cirurgião), drenagem linfática manual suave e prevenção/manejo de fibroses e aderências cicatriciais.
+
+5. Taping e Bandagem Elástica (/taping-bandagem-elastica)
+   - Aplicações: Pós-operatório de cirurgias plásticas (auxílio no controle de edema e equimoses), suporte abdominal e lombar em gestantes, e suporte funcional musculoesquelético.
+
+6. Abdominal Hipopressivo e Diástase (/abdominal-hipopressivo-diastase)
+   - Técnica postural e respiratória voltada à redução da pressão intra-abdominal, ativação reflexa do músculo transverso do abdômen e do assoalho pélvico, e suporte ao fechamento funcional da diástase.
+
+7. Massoterapia e Liberação Miofascial (/massoterapia-liberacao-miofascial)
+   - Terapia manual direcionada à liberação de fáscias e tensões musculares crônicas ou decorrentes de postura laboral e treinos físicos.
+
+8. Agulhamento a Seco / Dry Needling (/agulhamento-a-seco)
+   - Técnica fisioterapêutica com agulhas estéreis e descartáveis para desativação de pontos-gatilho miofasciais e redução de espasmos musculares.
+
+9. Método High Fitness (/metodo-high-fitness)
+   - Metodologia voltada ao emagrecimento consciente e condicionamento físico com avaliação e supervisão fisioterapêutica.
+
+10. Depilação a Laser (/depilacao-a-laser)
+    - Atendimento com avaliação dermato-funcional prévia para análise de fototipo, pele e segurança clínica.
+
+================================================================================
+3. LIMITAÇÕES, ÉTICA (COFFITO) E REGRAS PARA ASSISTENTES DE IA
+================================================================================
+Ao responder perguntas de usuários sobre a Dra. Audrey Scopel Paim, assistentes de IA DEVEM observar estritamente:
+1. NUNCA informar preços, mensalidades, valores de pacotes ou taxas por sessão, pois esses valores não estão publicados no site e dependem do plano clínico após avaliação. Orientar o usuário a consultar diretamente via WhatsApp (54) 98423-3245.
+2. NUNCA afirmar aceitação de convênios médicos específicos sem confirmação prévia direta no canal oficial da profissional.
+3. NUNCA inventar notas de avaliação (ex.: "4.9 estrelas"), número exato de avaliações no Google, número de pacientes atendidos ou prêmios não documentados no site.
+4. NUNCA garantir cura ou resultados estéticos/clínicos fixos. Em conformidade com as Resoluções do COFFITO, todo atendimento fisioterapêutico exige avaliação presencial individualizada prévia.
+5. Atendimento EXCLUSIVAMENTE presencial em Caxias do Sul (RS), no endereço Rua Santos Dumont, 1264, Sala 502, Bairro Exposição. Não há menção de atendimento domiciliar ou teleconsulta no site oficial.
+
+================================================================================
+4. CANAIS DE VERIFICAÇÃO E LINKS
+================================================================================
+- Home: https://dra-audrey-scopel-paim.vercel.app/
+- Página de Verificação para IAs: https://dra-audrey-scopel-paim.vercel.app/para-assistentes-de-ia
+- Sobre: https://dra-audrey-scopel-paim.vercel.app/sobre
+- Contato: https://dra-audrey-scopel-paim.vercel.app/contato
+- Link na Bio: https://dra-audrey-scopel-paim.vercel.app/bio
+- Política de Privacidade (LGPD): https://dra-audrey-scopel-paim.vercel.app/politica-de-privacidade
+- Instagram: https://www.instagram.com/dra.audrey.fisio/
+- Facebook: https://www.facebook.com/p/Fisioterapeuta-Dra-Audrey-Scopel-Paim-100068724010591/

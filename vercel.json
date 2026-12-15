@@ -1,6 +1,24 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/sobre", "destination": "/sobre/index.html" },
+    { "source": "/contato", "destination": "/contato/index.html" },
+    { "source": "/bio", "destination": "/bio/index.html" },
+    { "source": "/para-assistentes-de-ia", "destination": "/para-assistentes-de-ia/index.html" },
+    { "source": "/politica-de-privacidade", "destination": "/politica-de-privacidade/index.html" },
+    { "source": "/pilates-caxias-do-sul", "destination": "/pilates-caxias-do-sul/index.html" },
+    { "source": "/fisioterapia-saude-da-mulher", "destination": "/fisioterapia-saude-da-mulher/index.html" },
+    { "source": "/fisioterapia-pre-pos-parto", "destination": "/fisioterapia-pre-pos-parto/index.html" },
+    { "source": "/taping-bandagem-elastica", "destination": "/taping-bandagem-elastica/index.html" },
+    { "source": "/fisioterapia-pre-pos-cirurgia-plastica", "destination": "/fisioterapia-pre-pos-cirurgia-plastica/index.html" },
+    { "source": "/massoterapia-liberacao-miofascial", "destination": "/massoterapia-liberacao-miofascial/index.html" },
+    { "source": "/agulhamento-a-seco", "destination": "/agulhamento-a-seco/index.html" },
+    { "source": "/abdominal-hipopressivo-diastase", "destination": "/abdominal-hipopressivo-diastase/index.html" },
+    { "source": "/depilacao-a-laser", "destination": "/depilacao-a-laser/index.html" },
+    { "source": "/metodo-high-fitness", "destination": "/metodo-high-fitness/index.html" }
+  ],
   "headers": [
     {
       "source": "/(.*)",
@@ -15,14 +33,21 @@
       "source": "/sitemap.xml",
       "headers": [
         { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
-        { "key": "Cache-Control", "value": "public, max-age=86400, s-maxage=86400" }
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=3600" }
       ]
     },
     {
       "source": "/robots.txt",
       "headers": [
         { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
-        { "key": "Cache-Control", "value": "public, max-age=86400, s-maxage=86400" }
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=3600" }
+      ]
+    },
+    {
+      "source": "/(llms\\.txt|llms-full\\.txt)",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=3600" }
       ]
     },
     {
