@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="title-hipo desc-hipo">
+  <title id="title-hipo">Ilustração de Abdominal Hipopressivo e Diástase</title>
+  <desc id="desc-hipo">Diagrama clínico editorial representando respiração diafragmática, expansão costal e alinhamento da musculatura abdominal profunda.</desc>
+  <defs>
+    <linearGradient id="bg-hipo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4f7f5"/>
+      <stop offset="55%" stop-color="#e8efe9"/>
+      <stop offset="100%" stop-color="#f6f1e4"/>
+    </linearGradient>
+    <linearGradient id="core-glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#124d3a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#124d3a" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-hipo)"/>
+  <g opacity="0.22" stroke="#124d3a" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="200" y1="0" x2="200" y2="450"/>
+    <line x1="400" y1="0" x2="400" y2="450"/>
+    <line x1="600" y1="0" x2="600" y2="450"/>
+  </g>
+  <!-- Estabilidade e alinhamento central -->
+  <ellipse cx="400" cy="235" rx="140" ry="155" fill="url(#core-glow)" stroke="#124d3a" stroke-opacity="0.25" stroke-width="1.5"/>
+  <!-- Arcos costais / Expansao toracica -->
+  <path d="M295 160 C335 125, 378 122, 396 142" fill="none" stroke="#124d3a" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M505 160 C465 125, 422 122, 404 142" fill="none" stroke="#124d3a" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M275 198 C328 158, 376 155, 395 178" fill="none" stroke="#1a664d" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+  <path d="M525 198 C472 158, 424 155, 405 178" fill="none" stroke="#1a664d" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+  <!-- Onda diafragmatica ascendente -->
+  <path d="M245 236 Q320 202 400 184 Q480 202 555 236" fill="none" stroke="#b68d2c" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M270 264 Q335 234 400 220 Q465 234 530 264" fill="none" stroke="#b68d2c" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <!-- Linha alba e ativacao do transverso do abdomen -->
+  <line x1="400" y1="115" x2="400" y2="355" stroke="#124d3a" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <!-- Vetores sutis de aproximacao e tonus abdominal -->
+  <path d="M312 292 L374 292" fill="none" stroke="#124d3a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M364 284 L376 292 L364 300" fill="none" stroke="#124d3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M488 292 L426 292" fill="none" stroke="#124d3a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M436 284 L424 292 L436 300" fill="none" stroke="#124d3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Vetor ascendente diafragmatico -->
+  <path d="M400 225 L400 156" fill="none" stroke="#b68d2c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M390 168 L400 154 L410 168" fill="none" stroke="#b68d2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Base pelvica equilibrada -->
+  <path d="M320 340 Q400 368 480 340" fill="none" stroke="#124d3a" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="400" cy="115" r="5" fill="#124d3a"/>
+  <circle cx="400" cy="355" r="5" fill="#b68d2c"/>
+</svg>
