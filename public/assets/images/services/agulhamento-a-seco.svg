@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="title-dry desc-dry">
+  <title id="title-dry">Ilustração de Agulhamento a Seco (Dry Needling)</title>
+  <desc id="desc-dry">Ilustração anatômica clínica representando fibras musculares, ponto-gatilho miofascial e desativação com agulha filiforme.</desc>
+  <defs>
+    <linearGradient id="bg-dry" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fafaf8"/>
+      <stop offset="60%" stop-color="#eef3ef"/>
+      <stop offset="100%" stop-color="#f6f1e4"/>
+    </linearGradient>
+    <radialGradient id="trigger-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b68d2c" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#b68d2c" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#b68d2c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-dry)"/>
+  <!-- Camadas de fibras musculares -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M90 190 Q240 165 400 195 T710 185" stroke="#124d3a" stroke-opacity="0.22" stroke-width="2.5"/>
+    <path d="M90 218 Q245 198 400 226 T710 214" stroke="#124d3a" stroke-opacity="0.4" stroke-width="3"/>
+    <path d="M90 248 Q245 236 400 256 T710 246" stroke="#124d3a" stroke-opacity="0.65" stroke-width="3.5"/>
+    <path d="M90 278 Q245 266 400 284 T710 274" stroke="#124d3a" stroke-opacity="0.45" stroke-width="3"/>
+    <path d="M90 306 Q240 296 400 310 T710 304" stroke="#124d3a" stroke-opacity="0.22" stroke-width="2.5"/>
+  </g>
+  <!-- Area de relaxamento / desativacao do ponto-gatilho -->
+  <circle cx="400" cy="252" r="95" fill="url(#trigger-glow)"/>
+  <circle cx="400" cy="252" r="56" fill="none" stroke="#b68d2c" stroke-width="1.75" stroke-dasharray="5 5"/>
+  <circle cx="400" cy="252" r="32" fill="none" stroke="#124d3a" stroke-width="2" stroke-opacity="0.65"/>
+  <circle cx="400" cy="252" r="9" fill="#b68d2c"/>
+  <!-- Agulha filiforme precisa -->
+  <line x1="518" y1="88" x2="404" y2="246" stroke="#0a2e23" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="548" y1="48" x2="514" y2="94" stroke="#b68d2c" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="550" cy="46" r="4" fill="#0a2e23"/>
+  <!-- Linhas de alivio e fluidez tecidual -->
+  <path d="M295 344 Q400 326 505 344" fill="none" stroke="#124d3a" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round"/>
+  <circle cx="315" cy="252" r="3.5" fill="#124d3a" opacity="0.5"/>
+  <circle cx="485" cy="252" r="3.5" fill="#124d3a" opacity="0.5"/>
+</svg>

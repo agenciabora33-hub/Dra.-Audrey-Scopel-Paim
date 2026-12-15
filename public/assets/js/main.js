@@ -3,7 +3,7 @@
  * JavaScript Vanilla 60fps, Acessibilidade, SXO e Formulário de Contato
  */
 
-document.addEventListener('DOMContentLoaded', () => {
+const initClinicSite = () => {
   // 1. Mobile Menu Toggle + Escape Support
   const mobileToggle = document.querySelector('.mobile-toggle');
   const mobileNav = document.querySelector('.mobile-nav');
@@ -69,26 +69,11 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', syncHeaderState, { passive: true });
   }
 
-  // 4. 60fps GPU-Friendly Scroll Reveal via IntersectionObserver
+  // 4. Zero-Latency Availability: all sections remain visible at all times
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const revealEls = document.querySelectorAll('[data-reveal]');
-
-  if (revealEls.length > 0) {
-    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-      revealEls.forEach(el => el.classList.add('is-visible'));
-    } else {
-      const revealObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
-
-      revealEls.forEach(el => revealObserver.observe(el));
-    }
-  }
+  document.querySelectorAll('[data-reveal]').forEach(el => {
+    el.classList.add('is-visible');
+  });
 
   // 5. Verified Facts Counter Animation (Strictly real numbers with data-count)
   const counterEls = document.querySelectorAll('[data-count]');
@@ -211,4 +196,10 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
-});
+};
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initClinicSite);
+} else {
+  initClinicSite();
+}
